@@ -20,7 +20,7 @@
     "jake": "^10.9.4",
     "lodash": "^4.18.1",
     "minimatch": "^11.0.10",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.13.4",
     "path-to-regexp": "^8.4.0",
     "qs": "^6.16.0"
   }
